@@ -13,7 +13,7 @@ This allows you to retrieve content of the blocks that became inactive for all p
 Multiple content blocks checks to see what blocks you want to use by visiting that page and initializing what blocks are requested. Because you just visit the page in the admin panel, it makes an HTTP request to visit the front end programmatically. When something went wrong with this, it returns the error.
 
 Fix this by going to Settings > Multiple content blocks and disabling HTTP requests. You will have to visit a page manually to refresh the blocks.
-![Disable HTTP requests](http://imgur.com/vKUT5ya)
+![Disable HTTP requests](http://i.imgur.com/vKUT5ya.png)
 
 For more information about the WordPress function we use to do this: http://codex.wordpress.org/Function_API/wp_remote_get.
 
