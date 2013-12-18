@@ -8,6 +8,8 @@ You may have renamed or removed some blocks, or they just stopped working becaus
 
 This allows you to retrieve content of the blocks that became inactive for all possible reasons.
 
+![Show inactive blocks](http://i.imgur.com/7dusOWj.png)
+
 **I get the following error: "Your server doesn't allow remote HTTP requests using wp_remote_get. You will have to visit this page manually to update which blocks are used on each page.". What should I do?**
 
 Multiple content blocks checks to see what blocks you want to use by visiting that page and initializing what blocks are requested. Because you just visit the page in the admin panel, it makes an HTTP request to visit the front end programmatically. When something went wrong with this, it returns the error.
