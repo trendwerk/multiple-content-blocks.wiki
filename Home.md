@@ -2,7 +2,7 @@
 
 ***
 
-**My blocks suddenly disappeared! Where is my content?
+**My blocks suddenly disappeared! Where is my content?**
 You may have renamed or removed some blocks, or they just stopped working because of another exception. Anyway, go to Settings > Multiple content blocks and check "Show inactive blocks".
 
 This allows you to retrieve content of the blocks that became inactive for all possible reasons.
