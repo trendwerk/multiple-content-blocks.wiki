@@ -7,7 +7,7 @@
 The function `has_block()` is now defined by wordpress core:
 https://developer.wordpress.org/reference/functions/has_block/
 
-If you need this plugin to work, rename `has_block` or comment it out if you are not using it. See /assets/inc/template-tags.php
+If you need this plugin to work, rename `has_block` or comment it out if you are not using it. See [assets/inc/template-tags.php](https://github.com/trendwerk/multiple-content-blocks/blob/master/assets/inc/template-tags.php)
 
 **My blocks suddenly disappeared! Where is my content?**
 
