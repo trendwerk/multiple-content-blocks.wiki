@@ -2,6 +2,13 @@
 
 ***
 
+**I upgraded to wordpress version 5 and my site broke. Why?**
+
+The function `has_block()` is now defined by wordpress core:
+https://developer.wordpress.org/reference/functions/has_block/
+
+If you need this plugin to work, rename `has_block` or comment it out if you are not using it. See /assets/inc/template-tags.php
+
 **My blocks suddenly disappeared! Where is my content?**
 
 You may have renamed or removed some blocks, or they just stopped working because of another exception. Anyway, go to Settings > Multiple content blocks and check "Show inactive blocks".
